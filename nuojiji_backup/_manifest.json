@@ -1,6 +1,6 @@
 {
   "version": 7,
-  "timestamp": 1797005451252,
+  "timestamp": 1797006267133,
   "appVersion": "",
   "source": "auto",
   "device": "app-ios",
@@ -40,7 +40,6 @@
     "customCalendars",
     "groupChats",
     "xinsheng",
-    "xinshengRounds",
     "pomodoroSessions",
     "couplesData",
     "imageStore",
@@ -129,6 +128,7 @@
     "charLifePlans",
     "_migration",
     "globalSettings",
+    "xinshengRounds",
     "mcpServers"
   ],
   "chunkedTables": {
@@ -137,13 +137,13 @@
     "summaryEntries": 2,
     "roleStickers": 5,
     "ttsAudio": 25,
-    "xinshengRounds": 4,
     "imageStore": 152,
     "stickerStore": 4,
     "thinkingStore": 5,
     "healthEntries": 2,
     "fontStore": 21,
-    "rowFieldItems": 6
+    "rowFieldItems": 6,
+    "xinshengRounds": 4
   },
   "completedTables": {
     "characters": true,
@@ -260,6 +260,7 @@
   },
   "skippedTables": [
     "globalSettings",
+    "xinshengRounds",
     "mcpServers"
   ],
   "complete": false,
@@ -267,11 +268,6 @@
   "secretsIncluded": true,
   "inProgress": false,
   "files": {
-    "characters.json": {
-      "h": "g:2e7f7d3d0604ad7108add98718d057db5020f9dd",
-      "gz": false,
-      "b": "2e7f7d3d0604ad7108add98718d057db5020f9dd"
-    },
     "friendRequests.json": {
       "h": "g:011122e7e498c27e2b75e8f7db858ac7345b9f2a",
       "gz": false,
@@ -283,9 +279,14 @@
       "b": "c812bb1c31972796e07355390d257a33e3e51356"
     },
     "_localStorage.json": {
-      "h": "g:50d795d9de531f90797935ae1bf71c31e4f2031b",
+      "h": "g:05a66b6fde257fc7e46e0fcd9eefabeb6e727e59",
       "gz": false,
-      "b": "50d795d9de531f90797935ae1bf71c31e4f2031b"
+      "b": "05a66b6fde257fc7e46e0fcd9eefabeb6e727e59"
+    },
+    "characters.json": {
+      "h": "g:a59ae846e6537f2b102fe73fbe0bb89f77f72574",
+      "gz": false,
+      "b": "a59ae846e6537f2b102fe73fbe0bb89f77f72574"
     },
     "stickers_chunk_0.json": {
       "h": "g:92bb4efbb65a89a56d3bc63766fa4cf56ef47f4b",
@@ -316,11 +317,6 @@
       "h": "g:f89a5a16101683d7cca3bfd698bb65a87495263d",
       "gz": false,
       "b": "f89a5a16101683d7cca3bfd698bb65a87495263d"
-    },
-    "userState.json": {
-      "h": "g:be7fde09eb528702e1f9ab6e67ef6cb835b992cd",
-      "gz": false,
-      "b": "be7fde09eb528702e1f9ab6e67ef6cb835b992cd"
     },
     "userPosts.json": {
       "h": "g:5e39f5a5b66d4afe4e414c97c022afd445004f09",
@@ -396,6 +392,11 @@
       "h": "g:97186cd367d6343a1c40cbb307e719fbf5d65ab6",
       "gz": false,
       "b": "97186cd367d6343a1c40cbb307e719fbf5d65ab6"
+    },
+    "userState.json": {
+      "h": "g:5d4c8d38a2ffc59e1b38648571ca58a611adbcb6",
+      "gz": false,
+      "b": "5d4c8d38a2ffc59e1b38648571ca58a611adbcb6"
     },
     "messages_chunk_13.json": {
       "h": "g:eb81740fa9620b06c831724e13d88b7881865f22",
@@ -1082,25 +1083,20 @@
       "gz": false,
       "b": "b9c1b090cd0040a76fa3593c901fd59462f8d98b"
     },
-    "memory.json": {
-      "h": "g:c2db9eb626386ca9ee3e53f8190fcbe0adfa47de",
+    "messages_chunk_149.json": {
+      "h": "g:eeab8c1f3d7c87c30b5118d9f4044b94943007fb",
       "gz": false,
-      "b": "c2db9eb626386ca9ee3e53f8190fcbe0adfa47de"
+      "b": "eeab8c1f3d7c87c30b5118d9f4044b94943007fb"
     },
     "summaryEntries_chunk_0.json": {
       "h": "g:a1f39d425a83b88f8a83cb60684770e3c4675108",
       "gz": false,
       "b": "a1f39d425a83b88f8a83cb60684770e3c4675108"
     },
-    "messages_chunk_149.json": {
-      "h": "g:c7d0c42e5a5e899bb38f17e9ee23716441e9e640",
+    "memory.json": {
+      "h": "g:8bb975f548c80a204c089c34185891df9bb8aea3",
       "gz": false,
-      "b": "c7d0c42e5a5e899bb38f17e9ee23716441e9e640"
-    },
-    "summaryEntries_chunk_1.json": {
-      "h": "g:237d9dbb4870abd6c914191564f53a5a80f369fd",
-      "gz": false,
-      "b": "237d9dbb4870abd6c914191564f53a5a80f369fd"
+      "b": "8bb975f548c80a204c089c34185891df9bb8aea3"
     },
     "callLogs.json": {
       "h": "g:d0996c892cc89d68c1891ca9f74a67a238895278",
@@ -1347,30 +1343,15 @@
       "gz": false,
       "b": "e071c8e05d886e0fc2ea7a6c26592b07e5af727f"
     },
+    "summaryEntries_chunk_1.json": {
+      "h": "g:6eae609544525743b719fb1d9ae8d86a284df66a",
+      "gz": false,
+      "b": "6eae609544525743b719fb1d9ae8d86a284df66a"
+    },
     "xinsheng.json": {
-      "h": "g:280af865556bef0fc53ee3d4f48f9a180742cf48",
+      "h": "g:2b2a12b9f1d7c69c30ce548f97343fab7e9ab3a8",
       "gz": false,
-      "b": "280af865556bef0fc53ee3d4f48f9a180742cf48"
-    },
-    "xinshengRounds_chunk_0.json": {
-      "h": "g:ce5f6d96de88a1244562d5df21aff489565ea3b7",
-      "gz": false,
-      "b": "ce5f6d96de88a1244562d5df21aff489565ea3b7"
-    },
-    "xinshengRounds_chunk_1.json": {
-      "h": "g:24a51b024c24de57f350af86dcbf9a0d597dd9c7",
-      "gz": false,
-      "b": "24a51b024c24de57f350af86dcbf9a0d597dd9c7"
-    },
-    "xinshengRounds_chunk_2.json": {
-      "h": "g:6a638ad2710b595ce0ec82d7d5987c360bb228d4",
-      "gz": false,
-      "b": "6a638ad2710b595ce0ec82d7d5987c360bb228d4"
-    },
-    "xinshengRounds_chunk_3.json": {
-      "h": "g:1b33c1d3ef097bc0490b5dbf480ccd6940ebb8d9",
-      "gz": false,
-      "b": "1b33c1d3ef097bc0490b5dbf480ccd6940ebb8d9"
+      "b": "2b2a12b9f1d7c69c30ce548f97343fab7e9ab3a8"
     },
     "pomodoroSessions.json": {
       "h": "g:0637a088a01e8ddab3bf3fa98dbe804cbde1a0dc",
@@ -2292,11 +2273,6 @@
       "gz": false,
       "b": "332d3a755ec39a79828025dae0a486cbcf946320"
     },
-    "thinkingStore_chunk_4.json": {
-      "h": "g:44652025ba28c1cf4b2f10e52c45cd412fef148f",
-      "gz": false,
-      "b": "44652025ba28c1cf4b2f10e52c45cd412fef148f"
-    },
     "commitments.json": {
       "h": "g:0637a088a01e8ddab3bf3fa98dbe804cbde1a0dc",
       "gz": false,
@@ -2476,6 +2452,11 @@
       "h": "g:0637a088a01e8ddab3bf3fa98dbe804cbde1a0dc",
       "gz": false,
       "b": "0637a088a01e8ddab3bf3fa98dbe804cbde1a0dc"
+    },
+    "thinkingStore_chunk_4.json": {
+      "h": "g:ae07c0edb02ea6086fce7ad6ec1b92910a3fc1ad",
+      "gz": false,
+      "b": "ae07c0edb02ea6086fce7ad6ec1b92910a3fc1ad"
     },
     "rowFieldItems_chunk_0.json": {
       "h": "g:69eb48e27630867954a37c522143e6f6b07155b1",
@@ -2726,6 +2707,26 @@
       "h": "g:53e9700a7b7dbcf06568d6f1f4be03fb5be72f74",
       "gz": false,
       "b": "53e9700a7b7dbcf06568d6f1f4be03fb5be72f74"
+    },
+    "xinshengRounds_chunk_0.json": {
+      "h": "g:ce5f6d96de88a1244562d5df21aff489565ea3b7",
+      "gz": false,
+      "b": "ce5f6d96de88a1244562d5df21aff489565ea3b7"
+    },
+    "xinshengRounds_chunk_1.json": {
+      "h": "g:24a51b024c24de57f350af86dcbf9a0d597dd9c7",
+      "gz": false,
+      "b": "24a51b024c24de57f350af86dcbf9a0d597dd9c7"
+    },
+    "xinshengRounds_chunk_2.json": {
+      "h": "g:6a638ad2710b595ce0ec82d7d5987c360bb228d4",
+      "gz": false,
+      "b": "6a638ad2710b595ce0ec82d7d5987c360bb228d4"
+    },
+    "xinshengRounds_chunk_3.json": {
+      "h": "g:1b33c1d3ef097bc0490b5dbf480ccd6940ebb8d9",
+      "gz": false,
+      "b": "1b33c1d3ef097bc0490b5dbf480ccd6940ebb8d9"
     }
   }
 }
